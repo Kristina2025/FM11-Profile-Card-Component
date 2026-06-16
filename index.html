@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Frontend Mentor | Profile card component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article class="card">
+        <div class="card__header">
+          <img
+            class="card__hero"
+            src="images/image-victor.jpg"
+            width="96"
+            height="96"
+          />
+        </div>
+        <div class="card__content">
+          <h1 class="card__name">
+            Victor Crest <span class="card__age">26</span>
+          </h1>
+          <p class="card__city">London</p>
+          <ul class="card__data">
+            <li class="card__data-item">
+              <span class="card__data-qt">80K</span>
+              <span class="card__data-info">Followers</span>
+            </li>
+            <li class="card__data-item">
+              <span class="card__data-qt">803K</span>
+              <span class="card__data-info">Likes</span>
+            </li>
+            <li class="card__data-item">
+              <span class="card__data-qt">1.4K</span>
+              <span class="card__data-info">Photos</span>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
