@@ -21,7 +21,16 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  background-image:
+    url(images/bg-pattern-top.svg), url(images/bg-pattern-bottom.svg);
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    top -480px left -540px,
+    top 228px left 37px;
   background-color: var(--color-blue-600);
+
+  background-size: contain, contain, contain;
+  padding: 1rem;
 }
 
 .card {
@@ -48,14 +57,9 @@ body {
   display: block;
   margin: 0 auto;
   transform: translate(-50%, 50%);
-
   border-radius: 50%;
   border: 5px solid var(--color-white);
 }
-
-/* .card__content {
-  padding: 4rem 2.313rem 1.5rem 2.313rem;
-} */
 
 .card__name {
   margin-top: 4rem;
@@ -103,4 +107,16 @@ body {
   letter-spacing: 1.5px;
   font-weight: 400;
   margin-top: 0.5rem;
+}
+
+/* --------------- TABLET and DESKTOP STYLES -------------- */
+
+@media (min-width: 768px) {
+  .card {
+    max-width: 21.875rem;
+  }
+
+  .card__data {
+    padding: 1.563rem 3.063rem;
+  }
 }
