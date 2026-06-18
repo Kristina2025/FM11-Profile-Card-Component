@@ -21,17 +21,61 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image:
+  /* background-image:
     url(images/bg-pattern-top.svg), url(images/bg-pattern-bottom.svg);
   background-repeat: no-repeat, no-repeat;
   background-position:
-    top -480px left -540px,
-    top 228px left 37px;
+    top -480px left -440px,
+    top 228px left 37px; */
   background-color: var(--color-blue-600);
-
-  background-size: contain, contain, contain;
   padding: 1rem;
+  position: relative;
 }
+
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  width: 978px;
+  height: 978px;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+body::before {
+  background-image: url("./images/bg-pattern-top.svg");
+
+  top: -500px;
+  left: -300px;
+}
+
+body::after {
+  background-image: url("./images/bg-pattern-bottom.svg");
+
+  bottom: -600px;
+  right: -250px;
+}
+
+/* .container::before {
+  content: "";
+  width: 978px;
+  height: 978px;
+  position: absolute;
+  top: -483.97px;
+  left: -538.47px;
+  background-image: url(images/bg-pattern-top.svg);
+  background-repeat: no-repeat;
+  z-index: -1;
+  transform: rotate(135deg);
+  transform-origin: center;
+}
+
+.container::after {
+  content: "";
+  width: 978px;
+  height: 978px;
+  position: absolute;
+} */
 
 .card {
   width: 100%;
