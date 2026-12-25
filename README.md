@@ -11,7 +11,6 @@ This is a solution to the [Profile card component challenge on Frontend Mentor](
 - [My process](#my-process)
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
 - [Author](#author)
 
 ## Overview
@@ -53,10 +52,6 @@ body {
     left 50vw top 40vh;
 }
 ```
-
-### Continued development
-
-I need to learn more about respobsive layouts.
 
 ## Author
 
